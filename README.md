@@ -12,3 +12,4 @@ python3 src/day01/p1.py
 ```
 
 ## Lessons
+1. Is it possible to memorise how to sort a dictionary?
