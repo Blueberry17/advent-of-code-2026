@@ -15,3 +15,4 @@ python3 src/day01/p1.py
 1. Is it possible to memorise how to sort a dictionary?
 2. That should not have taken so long, I'm definitely feeling rusty.
 3. Always remember to check for stupid errors before wasting time.
+4. Think of regex as a solution for every strong problem!
