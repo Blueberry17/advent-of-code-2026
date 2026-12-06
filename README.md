@@ -17,3 +17,4 @@ python3 src/day01/p1.py
 3. Always remember to check for stupid errors before wasting time.
 4. Think of regex as a solution for every strong problem!
 5. Keeps things simple.
+6. When things get hard, try to take a step back.
