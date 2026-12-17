@@ -20,3 +20,4 @@ python3 src/day01/p1.py
 6. When things get hard, try to take a step back.
 7. Always try to sneak linear equation solvers in, just like regexes.
 8. ```isqrt``` is very Pythonic.
+9. Just give up when you say J/L/F/7...
