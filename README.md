@@ -22,3 +22,4 @@ python3 src/day01/p1.py
 8. ```isqrt``` is very Pythonic.
 9. Just give up when you say J/L/F/7...
 10. Perhaps try remembering that A* does still exist.
+11. Lesson learn from 2023 day 5!
